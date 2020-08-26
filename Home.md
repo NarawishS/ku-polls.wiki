@@ -1,4 +1,5 @@
 # Welcome to the ku-polls wiki!
+Web application for conducting online polls and surveys using Django.
 * [[Vision Statement]]
 * [[Requirements]]
 
