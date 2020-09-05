@@ -35,7 +35,7 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 3. All navigation links work correctly.
 4. Application has some CSS styling and text is easy to read.
 5. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
-6. All code committed to Github on iteration1 branch and merged into master.
+6. All code committed to Github on `iteration1` branch and merged into `master`.
 
 ## Retrospective and TA Suggestions
 to be added.
