@@ -28,6 +28,8 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 7. Add CSS styling (Tutorial part 6)
 8. Add at least 2 interesting questions to the application.
     *Delete "what's up" question.
+9. Learn somemore HTML and css style coding
+10. upgrade site style
 
 ## Evaluation Criteria
 1. Application runs, displays list of current poll questions, allows voting on a question, shows vote totals for each answer to a question.
