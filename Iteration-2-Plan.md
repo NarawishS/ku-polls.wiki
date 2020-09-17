@@ -11,6 +11,8 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
     * Before that, be sure you have merged `iteration1` into `master` and pushed both to Github.
     * Create `iteration2` as a branch from `master` (not iteration1).
 
+4. Implement all feature and enchancements.
+
 ## Features and enhancements
 1. In the Question class, add a `end_date` attribute that is the ending date for voting.
     * You need run migrations after this, to update the database schema.
