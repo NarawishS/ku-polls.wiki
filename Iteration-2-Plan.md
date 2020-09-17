@@ -33,6 +33,7 @@ Sort them so that the newest questions are first
 6. Externalize configuration data.
 Remove the value of SECRET_KEY and DEBUG from settings.py and put their values in a .env file.
 
+## Evaluation Criteria
 
 Don’t commit .env to Git.
 See Externalize Configuration for how to do this.  
