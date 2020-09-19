@@ -1,6 +1,37 @@
 ## Iteration 2 Plan
 **Goal:** The objective of this iteration is to improve the navigation and page layout, and add an ending date for voting on a poll. Another objective is to externalize configuration data for security and portability.
 
+## Features and enhancements
+1. In the Question class, add a `end_date` attribute that is the ending date for voting.
+    * You need run migrations after this, to update the database schema.
+
+2. In the Question class, add two methods:
+    * `is_published` returns true if current date is on or after question’s publication date
+    * `can_vote` returns true if voting is currently allowed for this question
+
+3. Create unit tests for `is_published` and `can_vote`.
+
+4. If someone navigates to the polls detail page for a poll where voting is not allowed, redirect them to the polls index page and show an error message.
+    * Suggest you use the “Django Messages Framework” for this. It’s simpler than passing an error_message via the context.
+    * [Messages Framework](https://cpske.github.io/ISP/django/messages-framework/) is shown in [topics list](https://cpske.github.io/ISP/) on class github.io site.
+
+5. Improve navigation.
+    * On polls index page, add “vote” and “results” links for each question.
+    * Only show “vote” link for a poll where voting is allowed.
+    * On the polls detail page, add a “Back to List of Polls” link so person can go back without voting. You can use your choice of text instead of “Back to List of Polls”.
+    * On the voting results page, also add a “Back to List of Polls” link.
+
+6. Improve appearance of voting results page. Make the votes align in a column, omit the word “votes” after the count – it’s redundant, remove the bullets.
+
+7. Index page - show all published poll questions, not just 5 most recent.
+    * Sort them so that the newest questions are first
+
+8. Externalize configuration data.
+    * Remove the value of SECRET_KEY and DEBUG from `settings.py` and put their values in a `.env` file.
+    * Don’t commit `.env` to Git.
+    * See [Externalize Configuration](https://cpske.github.io/ISP/django/external-configuration/) for how to do this.
+    * Use either the `python-decouple` or `django-environ` package. They are described on the class github.io site under “Externalize Configuration”.
+
 ## Tasks
 All tasks should be recorded on [Project Board for Iteration 2](https://github.com/NarawishS/ku-polls/projects/2)
 1. Create an “Iteration 2 Plan” in your ku-polls wiki and write a plan, using the same format as iteration1.
@@ -13,29 +44,15 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 
 4. Implement all feature and enchancements.
 
-## Features and enhancements
-1. In the Question class, add a `end_date` attribute that is the ending date for voting.
-    * You need run migrations after this, to update the database schema.
-2. In the Question class, add two methods:
-    * `is_published` returns true if current date is on or after question’s publication date
-    * `can_vote` returns true if voting is currently allowed for this question
-3. Create unit tests for `is_published` and `can_vote`.
-4. If someone navigates to the polls detail page for a poll where voting is not allowed, redirect them to the polls index page and show an error message.
-    * Suggest you use the “Django Messages Framework” for this. It’s simpler than passing an error_message via the context.
-    * [Messages Framework](https://cpske.github.io/ISP/django/messages-framework/) is shown in [topics list](https://cpske.github.io/ISP/) on class github.io site.
-5. Improve navigation.
-    * On polls index page, add “vote” and “results” links for each question.
-    * Only show “vote” link for a poll where voting is allowed.
-    * On the polls detail page, add a “Back to List of Polls” link so person can go back without voting. You can use your choice of text instead of “Back to List of Polls”.
-    * On the voting results page, also add a “Back to List of Polls” link.
-6. Improve appearance of voting results page. Make the votes align in a column, omit the word “votes” after the count – it’s redundant, remove the bullets.
+## Evaluation Criteria
+1. Application runs, displays list of published poll questions, allow voting on a open question, show vote totals for each answer to a question in table.
 
-7. Index page - show all published poll questions, not just 5 most recent.
-    * Sort them so that the newest questions are first
-8. Externalize configuration data.
-    * Remove the value of SECRET_KEY and DEBUG from `settings.py` and put their values in a `.env` file.
-    * Don’t commit `.env` to Git.
-    * See [Externalize Configuration](https://cpske.github.io/ISP/django/external-configuration/) for how to do this.
-    * Use either the `python-decouple` or `django-environ` package. They are described on the class github.io site under “Externalize Configuration”.
-  
+2. Poll questions has end_date attribute
+
+3. Application passes all unit tests.
+
+4. Application has redirect for closed poll questions.
+
+5. All code committed to Github on `iteration2` branch and merged into `master`.
+
 After making these changes, you may need to update some unit tests that you wrote in iteration1.
