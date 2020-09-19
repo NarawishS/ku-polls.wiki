@@ -58,4 +58,4 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 After making these changes, you may need to update some unit tests that you wrote in iteration1.
 
 ## Retrospective and TA Suggestions
-use your brain don't copy from Fatalai jon
+to be added.
