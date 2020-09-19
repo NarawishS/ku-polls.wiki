@@ -56,3 +56,6 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 5. All code committed to Github on `iteration2` branch and merged into `master`.
 
 After making these changes, you may need to update some unit tests that you wrote in iteration1.
+
+## Retrospective and TA Suggestions
+use your brain don't copy from Fatalai jon
