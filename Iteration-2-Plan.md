@@ -35,7 +35,7 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 8. Externalize configuration data.
     * Remove the value of SECRET_KEY and DEBUG from `settings.py` and put their values in a `.env` file.
     * Don’t commit `.env` to Git.
-    * See Externalize Configuration for how to do this.
+    * See [Externalize Configuration](https://cpske.github.io/ISP/django/external-configuration/) for how to do this.
     * Use either the `python-decouple` or `django-environ` package. They are described on the class github.io site under “Externalize Configuration”.
   
 After making these changes, you may need to update some unit tests that you wrote in iteration1.
